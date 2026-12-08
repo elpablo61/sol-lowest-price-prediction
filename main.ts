@@ -6,7 +6,7 @@ import { join } from "node:path";
 // already below the $60 round number. The break opens a fast flush to
 // the November shelf, so the 24h low lands at $57.40.
 const ENTRY =
-  "SOL bottoms at $57.40 in 24h — the round-number break opens a fast flush to the November shelf.";
+  "SOL prints $57.40 in 24h — the $60 break flushes it straight to the November shelf.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
